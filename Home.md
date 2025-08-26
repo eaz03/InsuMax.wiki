@@ -1,1 +1,5 @@
-Welcome to the InsuMax wiki!
+# InsuMax - Medical Supplies Store
+
+## About us
+
+## Our team
