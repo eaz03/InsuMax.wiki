@@ -1,2 +1,1 @@
-# PHP Code
-
+404 Not found.
