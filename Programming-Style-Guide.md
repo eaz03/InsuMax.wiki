@@ -1,7 +1,13 @@
 ## PHP
 
 ### Function, class and variable nomenclature
-Functions are to be specified in 
+
+- Functions are to be specified in camelCase
+- Classes are to be specified in PascalCase
+- Variables are to be specified in camelCase
+- Constants and to be specified in all capital letters
+- Routes are to be defined in lowercase as such: controller/functionality, eg. "item/add"
+
 
 ### Spacing and identantion
 
@@ -16,12 +22,14 @@ If Pint has not been downloaded, run:
 composer require laravel/pint --dev
 ```
 
-**Standard without Pint**
-
-Laravel Pint uses standard PSR-12 for style in PHP. If identation and spacing is carried out manually, refer to the PSR-12 guide.
-
-https://www.php-fig.org/psr/psr-12/
-
+Laravel Pint uses standard PSR-12 for style in PHP. If formatting is carried out manually, refer to the  [PSR-12 guide](https://www.php-fig.org/psr/psr-12/).
 
 ## HTML
+
+We will use [Google's HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
+
 ## CSS
+
+## References
+- https://www.php-fig.org/psr/psr-12/
+- https://google.github.io/styleguide/htmlcssguide.html
