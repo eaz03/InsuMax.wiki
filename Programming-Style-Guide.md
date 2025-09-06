@@ -28,7 +28,7 @@ Laravel Pint uses standard PSR-12 for style in PHP. If formatting is carried out
 We will use [Google's HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) for formatting raw HTML and CSS files. However, we will not use raw HTML and CSS, as most files will have Blade templating as well as HTML.
 
 ### Summary
-- Two space identation (not tabs)
+- Two space indentation (not tabs)
 - No trailing whitespace
 - Break lines at 80 characters
 - Lowercase HTML code
