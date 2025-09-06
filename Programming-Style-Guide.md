@@ -8,9 +8,9 @@
 - Routes are to be defined in lowercase with different functionalities separated by "/" as in "controller/functionality", eg. "item/add"
 
 
-### Spacing and indentantion
+### Spacing and indentation
 
-The project will use Laravel Pint as an automatic code styler for PHP code. Laravel Pint will ensure there is proper spacing and identation. To execute laravel Pint run:
+The project will use Laravel Pint as an automatic code styler for PHP code. Laravel Pint will ensure there is proper spacing and identation. To execute Laravel Pint run:
 
 ```
 ./vendor/bin/pint
