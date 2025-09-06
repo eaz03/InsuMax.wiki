@@ -41,7 +41,7 @@ For any JavaScript code used in the project, stick to the same naming convention
 
 ## Blade 
 
-We will use [Blade](https://laravel.com/docs/12.x/blade) for templating wherever possible. Utilize existing templates, child templates and maintain consistency between views and templates used. Refer to [Blade Examples](https://w3schools.tech/tutorial/laravel/laravel_blade_templates) for more information.
+We will use [Blade](https://laravel.com/docs/12.x/blade) for templating wherever possible. Utilize existing templates, child templates and maintain consistency between views and templates used. Refer to the following [guide](https://w3schools.tech/tutorial/laravel/laravel_blade_templates) for more information.
 
 
 
