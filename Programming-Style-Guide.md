@@ -38,6 +38,8 @@ We will use [Google's HTML/CSS Style Guide](https://google.github.io/styleguide/
 
 For any JavaScript code used in the project, stick to the same naming conventions as in PHP. For formatting functions, loops and control structures, refer to the following [W3 School´s Guide](https://www.w3schools.com/js/js_conventions.asp).
 
+For more detailed instructions on how to format a JavaScript file, refer to [Google´s JavaScript Guide](https://codiepp.github.io/styleguide/jsguide.html#:~:text=This%20document%20serves%20as%20the%20complete%20definition%20of,only%20if%20it%20adheres%20to%20the%20rules%20herein.).
+
 
 ## Blade 
 
@@ -52,3 +54,4 @@ We will use [Blade](https://laravel.com/docs/12.x/blade) for templating wherever
 - https://laravel.com/docs/12.x/blade
 - https://w3schools.tech/tutorial/laravel/laravel_blade_templates
 - https://www.w3schools.com/js/js_conventions.asp
+- https://codiepp.github.io/styleguide/jsguide.html#:~:text=This%20document%20serves%20as%20the%20complete%20definition%20of,only%20if%20it%20adheres%20to%20the%20rules%20herein.
