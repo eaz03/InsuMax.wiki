@@ -1,14 +1,26 @@
 ## Laravel
 
 ### PHP Code
+PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/psr/psr-12/)
 
 ### Controllers
+
+- Do not carry out "echo" operations inside controllers
+- Functionality other than transfering and rendering the view, such as validation, DB access or mathematical operations, are to be done in external utils
+- Do not import controllers for use in other processes
 
 ### Models
 
 ### Views
+- All views must have Blade templating to extend the base layout.
+- There is to be no mixing of PHP with HTML in the views
 
 ### Routes
+- All routes must be associated with a controller, rather than specifying the function in the routes file.
+- All routes must have a single resposibility, and there cannot be two routes with the same name but different method (GET, POST)
+- The paths to each controller must be specified after imports as constants
+- Route names must be associated to controller names
+
 
 
 ## HTML & CSS
