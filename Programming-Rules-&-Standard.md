@@ -1,27 +1,35 @@
 ## Laravel
 
 ### PHP Code
-PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/psr/psr-12/)
+PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/psr/psr-12/). 
+
+#### Key points
+- There should be type annotations where possible, for parameters and return values in functions, classes and methods
+- Utilize dependency inversion where possible
 
 ### Controllers
 
 - Do not carry out "echo" operations inside controllers
 - Functionality other than transfering and rendering the view, such as validation, DB access or mathematical operations, are to be done in external utils
 - Do not import controllers for use in other processes
+- Send information to the front end in a single dictionary eg. viewData
+- Do not send visual layer information through a controller, eg. "title", "subtitle"
+- Only store primitive types in session, never objects
+- Always use getters & setters when using objects
 
 ### Models
 
 ### Views
 - All views must have Blade templating to extend the base layout.
 - There is to be no mixing of PHP with HTML in the views
+- Store all text in resources/lang
+- Always use getters for parameter acquisition in classes
 
 ### Routes
 - All routes must be associated with a controller, rather than specifying the function in the routes file.
 - All routes must have a single resposibility, and there cannot be two routes with the same name but different method (GET, POST)
 - The paths to each controller must be specified after imports as constants
 - Route names must be associated to controller names
-
-
 
 ## HTML & CSS
 
@@ -35,3 +43,4 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - https://laravel.com/docs/12.x/blade
 - https://w3schools.tech/tutorial/laravel/laravel_blade_templates
 - https://www.w3schools.com/js/js_conventions.asp
+- Class presentations and classes
