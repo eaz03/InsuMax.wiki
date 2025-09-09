@@ -19,8 +19,18 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - Always use getters & setters when using objects
 
 ### Models
-- Validations for creating a class are to be done in the model file for the class
 - Only one table is to be created per migration file
+- There should be a comment in each Model file with information pertaining to the attributes as follows:
+```
+  /**
+     * PRODUCT ATTRIBUTES
+     * $this->attributes['id'] - int - contains the product primary key (id)
+     * $this->attributes['name'] - string - contains the product name
+```
+- Fillable attributes must be specified after the comment in a single line
+- Validations for creating the class are to be done in a static function inside the model file for the class
+- Getters and setters must be included for all attributes, except setters for id and timestamps
+
 
 ### Views
 - All views must have Blade templating to extend the base layout.
