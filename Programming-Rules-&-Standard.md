@@ -6,6 +6,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 #### Key points
 - There should be type annotations where possible, for parameters and return values in functions, classes and methods
 - Utilize dependency inversion where possible
+- There should be only one class per file, and where possible have the file name match the class name
 
 ### Controllers
 
@@ -19,6 +20,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 
 ### Models
 - Validations for creating a class are to be done in the model file for the class
+- Only one table is to be created per migration file
 
 ### Views
 - All views must have Blade templating to extend the base layout.
