@@ -10,7 +10,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 ### Controllers
 
 - Do not carry out "echo" operations inside controllers
-- Functionality other than transfering and rendering the view, such as validation, DB access or mathematical operations, are to be done in external utils
+- Functionality other than transfering and rendering the view, such as validation, or reusable logic are to be done in external utils
 - Do not import controllers for use in other processes
 - Send information to the front end in a single associative array eg. $viewData
 - Do not send visual layer information through a controller, eg. "title", "subtitle"
