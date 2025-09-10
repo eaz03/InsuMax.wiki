@@ -30,7 +30,10 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - Fillable attributes must be specified after the comment in a single line
 - Validations for creating the class are to be done in a static function inside the model file for the class
 - Getters and setters must be included for all attributes, except setters for id and timestamps
-
+- For one to many relations, foreign keys are to be specified using "constrained" as such:
+```
+$table->foreignId('other_id')->constrained()->onDelete('cascade');
+```
 
 ### Views
 - All views must have Blade templating to extend the base layout.
