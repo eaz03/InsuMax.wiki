@@ -41,6 +41,7 @@ $table->foreignId('other_id')->constrained()->onDelete('cascade');
 - There is to be no mixing of PHP with HTML in the views
 - Store all text in resources/lang
 - Always use getters for parameter acquisition in classes
+- Use @csrf in forms
 
 ### Routes
 - All routes must be associated with a controller, rather than specifying the function in the routes file.
