@@ -18,6 +18,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - Only store primitive types in session, never objects
 - Always use getters & setters when using objects
 - Always do eager loading when possible to minimize database querying
+- Try to minimize the amount of results from a db query, that is, if only products with id=3 are needed, dont load all products
 
 ### Models
 - Only one table is to be created per migration file
