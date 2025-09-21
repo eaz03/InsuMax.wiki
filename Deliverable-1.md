@@ -8,7 +8,7 @@ We also designed a smaller version of our logo:
 
 # Verbal Model
 # Class Diagram
-![Class Diagram](https://github.com/user-attachments/assets/ae67b26f-2f9f-4120-ab68-04ab58c6e846)
+![Class Diagram](https://github.com/user-attachments/assets/455d9ab0-ec94-49c1-a75b-1b50057a7ed4)
 
 # Architechture Diagram
 ![Architecture Diagram](https://github.com/user-attachments/assets/cabbf29f-734c-4d63-b546-644f4e5c1a6c)
