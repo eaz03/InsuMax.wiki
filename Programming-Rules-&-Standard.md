@@ -14,7 +14,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - Limit controller functionality to receiving information from the views and redirecting to other views. Make sure as much logic as possible is done in external utils.
 - Do not import controllers in other controllers
 - Send information to the front end in a single associative array ``` $viewData``` eg. view(example.index)->with('viewData',$viewData)
-- Use Lang for visual layer information such as titles, subtitles and paragraphs. Do not send this information from the controller.
+- Use ```lang``` for visual layer information such as titles, subtitles and paragraphs. Do not send this information from the controller.
 - Only store primitive types in session, never objects
 - Always use getters & setters when using objects
 - Always do eager loading when possible to minimize database querying
@@ -38,14 +38,17 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 ```
 $table->foreignId('other_id')->constrained()->onDelete('cascade');
 ```
-- 
+- Use Eloquent's ```HasMany```, ```HasOne```, ```belongsTo``` when implementing model relations
+
 
 ### Views
-- All views must have Blade templating to extend the base layout.
-- There is to be no mixing of PHP with HTML in the views
+- All views must have Blade templating that extends the base layout.
+- There is to be no mixing of raw PHP with HTML in the views
 - Store all text in resources/lang
 - Always use getters for parameter acquisition in classes
 - Use @csrf in forms
+- Always use ```lang``` for text in a view, except when receiving varaible information from controllers
+- 
 
 ### Routes
 - All routes must be associated with a controller, rather than specifying the function in the routes file.
