@@ -12,6 +12,4 @@ We also designed a smaller version of our logo:
 
 # Architechture Diagram
 ![Architecture Diagram](https://github.com/user-attachments/assets/cabbf29f-734c-4d63-b546-644f4e5c1a6c)
-![Relationships Diagram](https://github.com/user-attachments/assets/1085276f-5c64-486d-88dc-0c40753a6947)
-
-
+![Relationships Diagram](https://github.com/user-attachments/assets/15641d3a-b378-4caf-bc48-0ee8194158df)
