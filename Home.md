@@ -14,9 +14,9 @@
 
 [Deliverable 1](https://github.com/EAZ-EAFIT/InsuMax/wiki/Deliverable-1)
 
-## Programming Style Guide
+## Programming Rules & Standard
 
-[Programming Style Guide](https://github.com/EAZ-EAFIT/InsuMax/wiki/Programming-Style-Guide)
+[Programming Rules & Standard](https://github.com/EAZ-EAFIT/InsuMax/wiki/Programming-Rules-&-Standard)
 
 ## Programming Style Guide
 
