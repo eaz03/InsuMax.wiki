@@ -50,11 +50,6 @@ $table->foreignId('other_id')->constrained()->onDelete('cascade');
 - The paths to each controller must be specified after imports as constants
 - Route names must be associated to controller names
 
-## HTML & CSS
-
-## JavaScript
-
-
 ## References
 - https://www.php-fig.org/psr/psr-12/
 - https://google.github.io/styleguide/htmlcssguide.html
