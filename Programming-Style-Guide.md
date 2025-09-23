@@ -23,6 +23,10 @@ composer require laravel/pint --dev
 
 Laravel Pint uses standard PSR-12 for style in PHP. If formatting is carried out manually, refer to the  [PSR-12 guide](https://www.php-fig.org/psr/psr-12/).
 
+### When to use Laravel Pint
+
+Laravel Pint is to be used frequently in the development cycle, ideally before every commit to ensure that there is always good code styling.
+
 ## HTML & CSS
 
 We will use [Google's HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) for formatting raw HTML and CSS files. However, we will not use raw HTML and CSS, as most files will have Blade templating as well as HTML.
