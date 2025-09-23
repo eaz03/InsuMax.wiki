@@ -2,7 +2,7 @@
 
 ## About us
 
-
+InsuMax is a medical supplies store geared at hospitals and clinics in the healthcare sector who require high quality clinical instruments and devices for their daily operation. Focused on ease of use and quality of life, InsuMax allows managers to easily order products in bulk and remember to buy them again in the future.
 
 ## Our team
 
