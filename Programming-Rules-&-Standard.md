@@ -11,14 +11,16 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 ### Controllers
 
 - Do not carry out "echo" operations inside controllers
-- Functionality other than transfering information to render the view, such as validation, or reusable logic should be done in external utils
+- Limit controller functionality to receiving information from the views and redirecting to other views. Make sure as much logic as possible is done in external utils.
 - Do not import controllers in other controllers
-- Send information to the front end in a single associative array ```bash $viewData``` eg. view(example.index)->with('viewData',$viewData)
-- Do not send visual layer information through a controller, eg. "title", "subtitle" CHECK
+- Send information to the front end in a single associative array ``` $viewData``` eg. view(example.index)->with('viewData',$viewData)
+- Use Lang for visual layer information such as titles, subtitles and paragraphs. Do not send this information from the controller.
 - Only store primitive types in session, never objects
 - Always use getters & setters when using objects
 - Always do eager loading when possible to minimize database querying
-- Try to minimize the amount of results from a db query, that is, if only products with id=3 are needed, dont load all products
+- Try to minimize the amount of results from a db query, that is, if only products with id=3 are needed, don't load all products
+- Ensure each controller has functions related exclusively to that controller's role. Make sure controller names are clear in their roles and that there is no confusion with other controller names.
+- Carry out all db queries inside the controller rather than in utils
 
 ### Models
 - Only one table is to be created per migration file
@@ -36,6 +38,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 ```
 $table->foreignId('other_id')->constrained()->onDelete('cascade');
 ```
+- 
 
 ### Views
 - All views must have Blade templating to extend the base layout.
