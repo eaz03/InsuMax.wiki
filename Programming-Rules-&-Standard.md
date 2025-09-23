@@ -13,7 +13,7 @@ PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/
 - Do not carry out "echo" operations inside controllers
 - Functionality other than transfering information to render the view, such as validation, or reusable logic should be done in external utils
 - Do not import controllers in other controllers
-- Send information to the front end in a single associative array eg. view(example.index)->with('viewData',$viewData)
+- Send information to the front end in a single associative array ```bash $viewData``` eg. view(example.index)->with('viewData',$viewData)
 - Do not send visual layer information through a controller, eg. "title", "subtitle" CHECK
 - Only store primitive types in session, never objects
 - Always use getters & setters when using objects
