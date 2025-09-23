@@ -7,6 +7,14 @@ We also designed a smaller version of our logo:
 ![Logo Sanentur Small](https://github.com/user-attachments/assets/ab205fb1-1417-400a-ba66-961b6644b1b7)
 
 # Verbal Model
+This project aims to build an e-commerce to sell medical supplies and equipment so that clinical institutions and independent doctors can have all the necessary materials in their practices.
+
+The scope of the project is to offer a variety of medical items that can be bought and, also, provide a seamless experience to our users allowing them to create wishlists and notifications.
+
+The involved actors include: our team as the developers of a platform to buy medical supplies, the customers that will be healthcare professionals or institutions, and the product suppliers.
+
+The benefit of this project is that this platform will provide a complete and unique source to buy this type of products, allowing our customers to rely only in our platform instead of having multiple suppliers.
+ 
 # Class Diagram
 ![Class Diagram](https://github.com/user-attachments/assets/ef692896-d746-4cd9-9bb7-7c696b47e767)
 
