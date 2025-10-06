@@ -20,4 +20,4 @@ The benefit of this project is that this platform will provide a complete and un
 
 # Architechture Diagram
 ![Architecture Diagram](https://github.com/user-attachments/assets/6bbf5703-ab89-44b8-bc37-46543071c04b)
-![Relationships Diagram](https://github.com/user-attachments/assets/15641d3a-b378-4caf-bc48-0ee8194158df)
+![Relationships Diagram](https://github.com/user-attachments/assets/44ec9f8b-deb2-4ed3-9fa0-d3d9c82fdd14)
