@@ -19,5 +19,5 @@ The benefit of this project is that this platform will provide a complete and un
 ![Class Diagram](https://github.com/user-attachments/assets/8ef7fece-6bbe-4a27-9138-d978dc5fd852)
 
 # Architechture Diagram
-![Architecture Diagram](https://github.com/user-attachments/assets/cabbf29f-734c-4d63-b546-644f4e5c1a6c)
+![Architecture Diagram](https://github.com/user-attachments/assets/6bbf5703-ab89-44b8-bc37-46543071c04b)
 ![Relationships Diagram](https://github.com/user-attachments/assets/15641d3a-b378-4caf-bc48-0ee8194158df)
