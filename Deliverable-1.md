@@ -16,7 +16,7 @@ The involved actors include: our team as the developers of a platform to buy med
 The benefit of this project is that this platform will provide a complete and unique source to buy this type of products, allowing our customers to rely only in our platform instead of having multiple suppliers.
  
 # Class Diagram
-![Class Diagram](https://github.com/user-attachments/assets/8ef7fece-6bbe-4a27-9138-d978dc5fd852)
+![Class Diagram](https://github.com/user-attachments/assets/cb4a652d-dd48-46d7-b021-1a8833d55259)
 
 # Architechture Diagram
 ![Architecture Diagram](https://github.com/user-attachments/assets/6bbf5703-ab89-44b8-bc37-46543071c04b)
