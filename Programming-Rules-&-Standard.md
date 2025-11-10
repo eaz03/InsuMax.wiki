@@ -1,7 +1,7 @@
 ## Laravel
 
 ### PHP Code
-PHP code must adhere when possible to standard [PSR-12](https://www.php-fig.org/psr/psr-12/). 
+PHP code must adhere to standard [PSR-12](https://www.php-fig.org/psr/psr-12/). 
 
 #### Key points
 - There should be type annotations where possible, for parameters and return values in functions, classes and methods.
