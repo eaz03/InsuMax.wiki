@@ -10,18 +10,13 @@
 
 ### Spacing and indentation
 
-The project will use Laravel Pint as an automatic code styler for PHP code. Laravel Pint will ensure there is proper spacing and indentation. Laravel Pint must be run before every commit. To execute Laravel Pint run:
+The project will use Laravel Pint as an automatic code styler for PHP code. Laravel Pint will ensure there is proper spacing and indentation. Laravel Pint must be run before every commit. To execute Laravel Pint, in the terminal run:
 
 ```
 ./vendor/bin/pint
 ```
-If Laravel Pint has not been downloaded, run:
 
-```
-composer require laravel/pint --dev
-```
-
-Laravel Pint uses standard PSR-12 for style in PHP. If formatting is carried out manually, refer to the  [PSR-12 guide](https://www.php-fig.org/psr/psr-12/).
+Laravel Pint uses standard PSR-12 for style in PHP. For more information, refer to the  [PSR-12 guide](https://www.php-fig.org/psr/psr-12/).
 
 ### When to use Laravel Pint
 
